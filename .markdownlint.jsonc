@@ -1,0 +1,4 @@
+{
+  // Tables and code blocks may exceed 80 characters; prose may not.
+  "MD013": { "tables": false, "code_blocks": false }
+}
