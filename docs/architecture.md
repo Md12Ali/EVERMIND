@@ -27,6 +27,15 @@ can be added later without rebuilding the platform.
 | 11 | Admin | Separate `/admin` area, server-side role check, audited actions |
 | 12 | Release gating | Phase 1 pages stay on a preview URL until sign-up works; unbuilt features say "Coming soon" |
 
+## Phase 1 hosting note (7 December 2026)
+
+At the owner's request, the Phase 1 public website is published now as a
+static export (`output: "export"`) on a free Render static site, built from
+the `phase-1/foundation` branch. It has no accounts, database or API keys.
+Phase 2 switches to a server build (Vercel, per decision 4) when sign-up is
+added. Until then, copy lives in `src/content/en.ts`; it moves to `next-intl`
+message files with the Phase 2 server build.
+
 ## Rules every change must follow
 
 - Secrets live only in server environment variables. Only the Supabase URL and
